@@ -1,0 +1,17 @@
+Primary Key Identification
+
+Analyzed both datasets and identified Primary Key as the unique identifier for integration.
+
+Justified selection by ensuring consistency across datasets while also noting potential challenges such as duplicate keys or missing values that could affect uniqueness.
+
+Data Cleaning
+
+Loaded both datasets in Python for preprocessing.
+
+Inspected column structures and applied cleaning steps, including:
+
+Handling missing values and duplicates.
+
+Ensuring consistent data types across both datasets for smooth integration.
+
+Applied language translation using Google Translator to standardize textual data across different languages. (This step was crucial to maintain uniformity and improve data usability.)

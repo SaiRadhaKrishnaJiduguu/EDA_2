@@ -1,0 +1,13 @@
+
+a) Primary Key Identification:
+
+The most suitable composite primary key appears to be a combination of:
+- Service Order Number (SO#)
+- Segment Number
+
+Rationale:
+1. Both datasets contain these fields consistently
+2. The combination appears to create unique records
+3. This matches the hierarchical nature of service orders where one order can have multiple segments
+
+

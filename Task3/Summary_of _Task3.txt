@@ -1,0 +1,2 @@
+I developed an EDA chatbot that performs trend analysis and root cause identification. It generates visualizations, investigates failure and fix patterns, and provides a summarized report(Which are deliverables for task2  & task3).
+
